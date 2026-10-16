@@ -47,9 +47,15 @@ This repository is dedicated to tracking my daily preparation for the AFCAT Exam
 | Subject | Channel Name | Playlist / Resource Link | Status |
 | :--- | :--- | :--- | :--- |
 | **Complete Course** | Defence Wallah | [PW AFCAT Lectures](https://youtube.com) | 🔄 In Progress |
-| **Maths & Reasoning** | Adda247 Defence | [Adda247 AFCAT Playlist](https://youtube.com) | ⏳ Not Started |
-| **Static GK** | Parchayeem GK | [Parchayeem Static GK](https://youtube.com) | ⏳ Not Started |
-| **English** | BYJU'S Defence | [BYJU'S AFCAT English](https://youtube.com) | ⏳ Not Started |
+| **maths** | defence wallah | [defence wallah AFCAT Playlist](https://www.youtube.com/playlist?list=PL3M0QAJjbrLjN5Artf4by4CLFn3I_xFJZ) | ⏳ Not Started |
+| **reasoning** | defence wallah | [defence wallah AFCAT Playlist](https://www.youtube.com/watch?v=IzOS4wLEsIM&list=PL3M0QAJjbrLgqijwbuBQPu5_uv8rS69kS) | ⏳ Not Started |
+| **GK** | defence wallah | [defence wallah GK](https://www.youtube.com/watch?v=oTnsJA3AK7o) | ⏳ Not Started |
+| **history** | defence wallah | [defence wallah history](https://www.youtube.com/watch?v=P65aLLRhwL0&list=PL3M0QAJjbrLhhy-PKTB3T2ZoA41ptNsfl) | ⏳ Not Started |
+| **polity** | defence wallah | [defence wallah polity](https://www.youtube.com/watch?v=ibbikM-zd-Q&list=PL3M0QAJjbrLh6a6-UHSlftxBEI_8dpKa_) | ⏳ Not Started |
+| **economy** | defence wallah | [defence wallah economy](https://www.youtube.com/watch?v=AVf-uWZ34nE&list=PL3M0QAJjbrLhs6obUK9RiZ2JKnOMvSzWh) | ⏳ Not Started |
+| **general science** | defence wallah | [defence wallah general science ](https://www.youtube.com/watch?v=61wa7B_Rn2k) | ⏳ Not Started |
+| **current affairs** | defence wallah | [defence wallah current affairs](https://www.youtube.com/watch?v=P65aLLRhwL0&list=PL3M0QAJjbrLhhy-PKTB3T2ZoA41ptNsfl) | ⏳ Not Started |
+| **English** | defence wallah | [defence wallah AFCAT English](https://www.youtube.com/watch?v=PJXCaGJF3Vg&list=PL3M0QAJjbrLhJ3Gr-1VrnHtyBJ1sRuHoz) | ⏳ Not Started |
 
 ---
 
