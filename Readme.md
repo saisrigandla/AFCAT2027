@@ -1,575 +1,443 @@
-# 🎖️ AFCAT 01/2027 – Ground Duty (Technical) Preparation Tracker
+# 🇮🇳 AFCAT 1 2027 — 45-Day Intensive Preparation Plan
 
-> **Mission:** Prepare for AFCAT 01/2027 from beginner level and become exam-ready through structured learning, daily practice, revision and mock tests.
-
-![Exam](https://img.shields.io/badge/Exam-AFCAT%2001%2F2027-blue)
-![Target](https://img.shields.io/badge/Target-Ground%20Duty%20Technical-success)
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+<p align="center">
+  <b>Beginner to Exam-Ready Foundation</b><br>
+  45 Days • 4 Hours/Day • 180 Total Study Hours
+</p>
 
 ---
 
-## 📌 1. Exam Information
+## 📌 1. Candidate Profile
 
-| Particular | Details |
+| Detail | Information |
 |---|---|
-| Examination | AFCAT 01/2027 |
-| Target Branch | Ground Duty (Technical) |
-| Conducting Authority | Indian Air Force |
-| Exam Date | 31 January 2027 |
-| Examination Mode | Online (CBT) |
-| Question Type | Objective (MCQs) |
-| Total Questions | 100 |
-| Maximum Marks | 300 |
-| Duration | 2 Hours |
-| Correct Answer | +3 |
-| Incorrect Answer | -1 |
-| Unattempted | 0 |
-| Examination Language | English |
+| Examination | AFCAT 1 2027 |
+| Qualification | B.Tech CSE Graduate – 2026 |
+| Experience | Fresher |
+| Preparation Level | Beginner |
+| Mathematics Level | Very Weak |
+| Application Status | Submitted |
+| Daily Study Time | 4 Hours |
+| Preparation Duration | 45 Days |
+| Total Study Hours | 180 Hours |
+| Learning Budget | ₹0 |
+| Career Goal | Indian Air Force |
 
-**Important:** The official notification does not guarantee a fixed number of questions for individual subjects. Prepare all four sections rather than relying on estimated section-wise distributions.
-
-### Official Examination Sections
-
-- [ ] English / Verbal Ability
-- [ ] General Awareness
-- [ ] Numerical Ability
-- [ ] Reasoning and Military Aptitude
+**Primary preference:** Ground Duty Technical Branch, subject to official eligibility requirements.
 
 ---
 
-## 📊 2. Preparation Dashboard
+## 🎯 2. Preparation Objectives
 
-Update this section regularly.
+This repository documents a structured 45-day preparation journey covering:
 
-| Subject | Status | Confidence |
-|---|---|---|
-| English | Not Started | Beginner |
-| General Awareness | Not Started | Beginner |
-| Numerical Ability | Not Started | Beginner |
-| Reasoning & Military Aptitude | Not Started | Beginner |
+- Numerical Ability
+- Verbal Ability in English
+- Reasoning and Military Aptitude
+- General Awareness
+- Defence Awareness
+- Current Affairs
+- Previous-Year Question Practice
+- Mock Tests
+- Performance Analysis
 
-### Progress Legend
+### Expected outcomes
 
-- [ ] Not Started
-- [x] Completed
-- [~] Currently Learning
+By the end of this preparation sprint, the objective is to:
 
-**Completion rule:** A topic is completed only after understanding the concept, solving questions independently, checking mistakes and revising it.
+1. Develop mathematical fundamentals from zero.
+2. Improve English grammar and vocabulary.
+3. Develop logical and analytical reasoning.
+4. Build General Awareness.
+5. Improve speed and accuracy.
+6. Understand AFCAT examination strategy.
+7. Identify and improve weak areas.
+8. Develop confidence through mock examinations.
+
+> Note: Completing this 45-day plan does not guarantee AFCAT qualification or selection. Consistent practice and continued revision are essential.
 
 ---
 
-# 📚 3. Complete Syllabus Tracker
+## 📚 3. AFCAT Examination Subjects
 
-## SECTION 1: ENGLISH
-
-**Official syllabus topics + supplementary practice topics**
-
-### A. Officially Listed Topics
-
-- [ ] Reading Comprehension
-- [ ] Detect Error in Sentence
-- [ ] Sentence Completion / Filling in the Correct Word
-- [ ] Synonyms
-- [ ] Antonyms
-- [ ] Cloze Test
-- [ ] Fill in the Gaps in a Paragraph
-- [ ] Idioms and Phrases
-- [ ] Analogy
-- [ ] Sentence Rearrangement
-- [ ] Substitution in a Sentence
-- [ ] One Word Substitution
-
-### B. Grammar Foundations
-
-- [ ] Parts of Speech
-- [ ] Nouns and Pronouns
-- [ ] Verbs
-- [ ] Adjectives and Adverbs
-- [ ] Articles
-- [ ] Prepositions
-- [ ] Conjunctions
-- [ ] Tenses
-- [ ] Subject-Verb Agreement
-- [ ] Active and Passive Voice
-- [ ] Direct and Indirect Speech
-
-### C. Additional Practice
-
-- [ ] Homonyms
-- [ ] Transformation of Sentences
-- [ ] Complex to Simple Sentences
-- [ ] Sentence Improvement
-- [ ] Commonly Confused Words
-- [ ] Vocabulary Revision
-
-**English Practice Tracker**
-
-| Activity | Target |
+| Subject | Main Areas |
 |---|---|
-| Grammar | Daily |
-| Vocabulary | 10–15 words daily |
-| Reading | Daily |
-| Topic-wise MCQs | Daily |
-| Revision | Weekly |
+| General Awareness | History, Geography, Polity, Science, Defence, Current Affairs |
+| English | Grammar, Vocabulary, Comprehension, Error Detection |
+| Numerical Ability | Arithmetic, Number System, Percentage, Time and Work |
+| Reasoning & Military Aptitude | Logical Reasoning, Verbal and Non-Verbal Reasoning, Spatial Ability |
+
+**Official examination portal:** https://afcat.cdac.in/
+
+Check the latest official notification for the applicable examination pattern, eligibility, marking scheme and dates.
 
 ---
 
-## SECTION 2: REASONING AND MILITARY APTITUDE
+## ⏰ 4. Daily Study Timetable
 
-The official syllabus specifies Verbal and Non-Verbal Reasoning. The following are topic-wise preparation areas, not a separately guaranteed official question list.
+Total study time: Exactly 4 hours (240 minutes).
 
-### A. Verbal Reasoning
-
-- [ ] Logical Sequence of Words
-- [ ] Blood Relations
-- [ ] Syllogism
-- [ ] Number Series
-- [ ] Letter Series
-- [ ] Odd One Out
-- [ ] Coding-Decoding
-- [ ] Series Completion
-- [ ] Cause and Effect
-- [ ] Dice
-- [ ] Cube and Cuboid
-- [ ] Analogy
-- [ ] Seating Arrangement
-- [ ] Character Puzzles
-- [ ] Direction Sense
-- [ ] Classification
-- [ ] Data Sufficiency
-- [ ] Arithmetic Reasoning
-- [ ] Verification of Truth
-- [ ] Logical Venn Diagrams
-
-### B. Non-Verbal Reasoning
-
-- [ ] Analytical Reasoning
-- [ ] Mirror Images
-- [ ] Water Images
-- [ ] Embedded Figures
-- [ ] Pattern Completion
-- [ ] Figure Matrix
-- [ ] Paper Folding
-- [ ] Paper Cutting
-- [ ] Rule Detection
-- [ ] Grouping of Images
-- [ ] Dot Situation
-- [ ] Shape Construction
-- [ ] Cubes and Dice
-- [ ] Picture Analogies
-
-### C. Reasoning Practice
-
-- [ ] Learn basic concepts
-- [ ] Practise topic-wise questions
-- [ ] Solve timed question sets
-- [ ] Identify repeated mistakes
-- [ ] Revise difficult patterns
-- [ ] Attempt sectional tests
-
----
-
-## SECTION 3: GENERAL AWARENESS
-
-### A. Indian History
-
-- [ ] Ancient Indian History
-- [ ] Medieval Indian History
-- [ ] Modern Indian History
-- [ ] Indian Freedom Movement
-- [ ] Important Historical Personalities
-- [ ] Important Historical Events
-
-### B. Defence Awareness
-
-- [ ] History of Indian Air Force
-- [ ] Indian Air Force Commands
-- [ ] Indian Air Force Aircraft
-- [ ] Indian Military Ranks
-- [ ] Defence Exercises
-- [ ] Indian Army
-- [ ] Indian Navy
-- [ ] Indian Air Force
-- [ ] Tri-Service Operations
-- [ ] Defence Organisations
-- [ ] Missiles and Defence Systems
-- [ ] Important Defence Appointments
-
-### C. Current Affairs
-
-- [ ] National Current Affairs
-- [ ] International Current Affairs
-- [ ] Defence Current Affairs
-- [ ] Military Exercises
-- [ ] Important Government Schemes
-- [ ] Important Appointments
-- [ ] Awards and Honours
-- [ ] International Relations
-- [ ] Important Summits
-- [ ] National and International Events
-
-### D. Geography
-
-- [ ] Physical Geography
-- [ ] Indian Geography
-- [ ] World Geography
-- [ ] Indian Rivers
-- [ ] Mountains and Plateaus
-- [ ] Climate
-- [ ] Natural Resources
-- [ ] Important Countries and Capitals
-- [ ] Important Straits and Oceans
-
-### E. Indian Polity
-
-- [ ] Indian Constitution
-- [ ] Fundamental Rights
-- [ ] Fundamental Duties
-- [ ] Directive Principles
-- [ ] President and Vice President
-- [ ] Prime Minister and Council of Ministers
-- [ ] Parliament
-- [ ] Supreme Court
-- [ ] Constitutional Bodies
-
-### F. Economy
-
-- [ ] Basic Economic Concepts
-- [ ] Indian Economy
-- [ ] Banking Basics
-- [ ] Inflation
-- [ ] Budget
-- [ ] GDP
-- [ ] Important Economic Organisations
-
-### G. Science and Technology
-
-- [ ] Basic Physics
-- [ ] Basic Chemistry
-- [ ] Basic Biology
-- [ ] Space Technology
-- [ ] ISRO
-- [ ] Defence Technology
-- [ ] Important Scientific Discoveries
-- [ ] Recent Technological Developments
-
-### H. Other Important Topics
-
-- [ ] Sports
-- [ ] National and International Organisations
-- [ ] Art and Culture
-- [ ] Important Personalities
-- [ ] Environment and Ecology
-- [ ] Important Days
-- [ ] Books and Authors
-- [ ] Awards and Honours
-
-### Current Affairs Revision
-
-- [ ] September 2026
-- [ ] October 2026
-- [ ] November 2026
-- [ ] December 2026
-- [ ] January 2027 (up to exam)
-
-**Target:** Cover the 12 months preceding the examination, prioritising the most relevant and recent events.
-
----
-
-## SECTION 4: NUMERICAL ABILITY
-
-**Priority: Highest**
-
-Start from basic calculations. Do not begin advanced questions without understanding the foundations.
-
-### A. Mathematical Foundations
-
-- [ ] Addition
-- [ ] Subtraction
-- [ ] Multiplication
-- [ ] Division
-- [ ] BODMAS
-- [ ] Multiplication Tables
-- [ ] Fractions
-- [ ] Decimal Numbers
-- [ ] Conversions: Fractions to Decimals
-- [ ] Conversions: Percentages to Fractions
-- [ ] Squares
-- [ ] Cubes
-- [ ] Square Roots
-- [ ] Cube Roots
-
-### B. Officially Listed Numerical Topics
-
-- [ ] Decimal Fractions
-- [ ] Time and Work
-- [ ] Average
-- [ ] Percentage
-- [ ] Profit and Loss
-- [ ] Ratio and Proportion
-- [ ] Simple Interest
-- [ ] Compound Interest
-- [ ] Time and Distance
-- [ ] Races
-- [ ] Trains
-- [ ] Boats and Streams
-- [ ] Area and Perimeter
-- [ ] Probability
-- [ ] Number System
-- [ ] Number Series
-- [ ] Mixture and Allegation
-- [ ] Clocks
-
-### C. Additional Mathematical Practice
-
-- [ ] HCF
-- [ ] LCM
-- [ ] Mensuration
-- [ ] Heights and Distances
-- [ ] Statistics
-- [ ] Mean
-- [ ] Median
-- [ ] Mode
-- [ ] Exponents and Powers
-- [ ] Squares and Cubes Revision
-
-### D. Numerical Ability Practice
-
-- [ ] Learn formulas
-- [ ] Understand basic concepts
-- [ ] Solve beginner-level questions
-- [ ] Solve AFCAT-level MCQs
-- [ ] Practise mental calculations
-- [ ] Improve calculation speed
-- [ ] Maintain a formula notebook
-- [ ] Maintain a mistake notebook
-- [ ] Take timed sectional tests
-
----
-
-# 🗓️ 4. Preparation Timeline
-
-**Preparation Period: 17 November 2026 – 30 January 2027**
-
-| Phase | Dates | Main Objective |
-|---|---|---|
-| Phase 1 | 17–30 November | Build foundations |
-| Phase 2 | 1–20 December | Cover major syllabus topics |
-| Phase 3 | 21 December–10 January | Complete remaining topics and PYQs |
-| Phase 4 | 11–25 January | Mock tests and improvement |
-| Phase 5 | 26–30 January | Final revision |
-
-### Phase 1: Foundation
-
-- [ ] Basic Maths calculations
-- [ ] English grammar basics
-- [ ] Number and letter series
-- [ ] Basic reasoning
-- [ ] General Awareness foundations
-
-### Phase 2: Syllabus Coverage
-
-- [ ] Major Numerical Ability chapters
-- [ ] English syllabus
-- [ ] Verbal reasoning
-- [ ] Non-verbal reasoning
-- [ ] Static General Awareness
-- [ ] Defence awareness
-- [ ] Current affairs
-
-### Phase 3: Practice
-
-- [ ] Previous-year questions
-- [ ] Topic-wise tests
-- [ ] Sectional tests
-- [ ] Weak-topic improvement
-- [ ] Formula revision
-- [ ] Current affairs revision
-
-### Phase 4: Mock Tests
-
-- [ ] Full-length Mock 01
-- [ ] Full-length Mock 02
-- [ ] Full-length Mock 03
-- [ ] Full-length Mock 04
-- [ ] Full-length Mock 05
-- [ ] Analyse every mock
-- [ ] Improve accuracy and time management
-
-### Phase 5: Final Revision
-
-- [ ] Maths formulas
-- [ ] English vocabulary
-- [ ] Grammar rules
-- [ ] Reasoning patterns
-- [ ] Static GK
-- [ ] Defence current affairs
-- [ ] Important national and international events
-- [ ] Final mock review
-
----
-
-# ⏰ 5. Daily Study Timetable
-
-**Daily Available Time: 3–4 Hours**
-
-| Subject | Time |
+| Subject | Daily Duration |
 |---|---:|
-| Numerical Ability | 90 minutes |
-| English | 35 minutes |
-| Reasoning | 45 minutes |
-| General Awareness | 40 minutes |
-| Revision and Practice | 20 minutes |
-| **Total** | **3 hours 50 minutes** |
+| Mathematics | 75 minutes |
+| English | 45 minutes |
+| Reasoning & Military Aptitude | 45 minutes |
+| General Awareness & Current Affairs | 45 minutes |
+| Revision & Daily Test | 30 minutes |
+| **Total** | **240 minutes** |
 
-### Daily Completion Tracker
+### Daily study rules
 
-- [ ] Numerical Ability
-- [ ] English
-- [ ] Reasoning
-- [ ] General Awareness
-- [ ] Revision
-- [ ] Daily question practice
-
----
-
-# 📅 6. Daily Study Log
-
-Use this template for each study day.
-
-| Date | Subject | Topic | Questions Solved | Accuracy | Status |
-|---|---|---|---:|---:|---|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-
-### Daily Reflection
-
-- **What did I learn?**
-- **What did I understand?**
-- **What mistakes did I make?**
-- **What needs revision?**
-- **What is tomorrow's target?**
+- Learn concepts before memorising shortcuts.
+- Solve questions independently.
+- Maintain a separate mathematics formula notebook.
+- Maintain an English vocabulary notebook.
+- Record incorrect answers.
+- Revise previously studied topics.
+- Take daily assessments.
 
 ---
 
-# 🔁 7. Revision Tracker
+# 🗓️ 5. Complete 45-Day Roadmap
 
-| Revision | Completion |
+## PHASE 1 — FOUNDATION (Days 1–9)
+
+**Objective:** Build basic subject knowledge.
+
+| Day | Mathematics | English | Reasoning | General Awareness |
+|---|---|---|---|---|
+| 01 | Number System | Parts of Speech | Analogy | Ancient History |
+| 02 | Fractions & Decimals | Nouns & Pronouns | Classification | Indian Geography |
+| 03 | Divisibility, HCF & LCM | Verbs | Number Series | Indian History |
+| 04 | Simplification | Adjectives & Adverbs | Alphabet Series | World Geography |
+| 05 | Percentage Basics | Articles | Coding-Decoding | Indian Constitution |
+| 06 | Percentage Problems | Prepositions | Direction Sense | Fundamental Rights |
+| 07 | Ratio & Proportion | Conjunctions | Blood Relations | Physics Basics |
+| 08 | Average | Basic Tenses | Ranking | Chemistry Basics |
+| 09 | Foundation Revision | Grammar Revision | Reasoning Revision | GA Revision |
+
+**Milestone:** Complete the first foundation assessment.
+
+## PHASE 2 — CONCEPT DEVELOPMENT (Days 10–18)
+
+**Objective:** Strengthen arithmetic, grammar and reasoning.
+
+| Day | Mathematics | English | Reasoning | General Awareness |
+|---|---|---|---|---|
+| 10 | Profit & Loss | Subject-Verb Agreement | Number Series | Modern History |
+| 11 | Simple Interest | Tenses | Coding-Decoding | Indian Geography |
+| 12 | Compound Interest | Error Detection | Blood Relations | Indian Polity |
+| 13 | Time & Work | Sentence Improvement | Direction Test | Biology |
+| 14 | Pipes & Cisterns | Synonyms | Venn Diagrams | Physics |
+| 15 | Speed, Distance & Time | Antonyms | Classification | Chemistry |
+| 16 | Train Problems | Idioms & Phrases | Ranking | Defence Awareness |
+| 17 | Boats & Streams | One-Word Substitution | Logical Reasoning | Indian Air Force |
+| 18 | Sectional Revision | English Test | Reasoning Test | GA Test |
+
+**Milestone:** Complete the second sectional assessment.
+
+## PHASE 3 — EXAM-LEVEL PRACTICE (Days 19–27)
+
+**Objective:** Move from basic concepts to examination-level questions.
+
+| Day | Mathematics | English | Reasoning | General Awareness |
+|---|---|---|---|---|
+| 19 | Mensuration | Active & Passive Voice | Figure Series | World History |
+| 20 | Geometry Basics | Direct & Indirect Speech | Mirror Images | Indian Geography |
+| 21 | Basic Algebra | Sentence Completion | Water Images | Indian Polity |
+| 22 | Probability Basics | Cloze Test | Embedded Figures | General Science |
+| 23 | Mixtures & Alligation | Reading Comprehension | Figure Completion | Defence Organisations |
+| 24 | Mixed Arithmetic | Vocabulary Revision | Spatial Reasoning | Military Ranks |
+| 25 | Number Problems | Grammar Practice | Non-Verbal Reasoning | Defence Exercises |
+| 26 | Arithmetic Test | English Test | Reasoning Test | Current Affairs |
+| 27 | Complete Revision | Complete Revision | Complete Revision | Complete Revision |
+
+**Milestone:** Complete the exam-level assessment.
+
+## PHASE 4 — INTENSIVE PRACTICE (Days 28–36)
+
+**Objective:** Improve speed, accuracy and question-solving ability.
+
+| Day | Primary Focus |
 |---|---|
-| First Revision | [ ] |
-| Second Revision | [ ] |
-| Third Revision | [ ] |
-| Timed Practice | [ ] |
-| Final Revision | [ ] |
+| 28 | Numerical Ability – Mixed Practice |
+| 29 | English – Grammar, Vocabulary and Comprehension |
+| 30 | Reasoning & Military Aptitude – Practice |
+| 31 | Indian and World Geography |
+| 32 | Indian History and Polity |
+| 33 | General Science and Defence Awareness |
+| 34 | Previous-Year Question Paper Practice |
+| 35 | Full-Length Mock Test 1 + Analysis |
+| 36 | Weak Topic Correction + Sectional Tests |
 
-### Revision Rules
+**Milestone:** Identify the three weakest subjects or topics.
 
-1. Revise the topic on the same day.
-2. Revisit it after a few days.
-3. Practise questions without looking at notes.
-4. Record incorrect answers.
-5. Retest weak topics.
+## PHASE 5 — FINAL REVISION (Days 37–45)
 
----
+**Objective:** Strengthen examination readiness.
 
-# 📝 8. Mock Test Performance Tracker
-
-| Mock | Date | Score / 300 | Correct | Incorrect | Unattempted | Analysis |
-|---|---|---:|---:|---:|---:|---|
-| Mock 01 | | | | | | |
-| Mock 02 | | | | | | |
-| Mock 03 | | | | | | |
-| Mock 04 | | | | | | |
-| Mock 05 | | | | | | |
-| Mock 06 | | | | | | |
-| Mock 07 | | | | | | |
-| Mock 08 | | | | | | |
-
-**Score Calculation:**
-
-`Score = (Correct Answers × 3) - (Incorrect Answers × 1)`
-
-### Mock Analysis Checklist
-
-- [ ] Identify weak subjects
-- [ ] Identify time-consuming questions
-- [ ] Identify careless mistakes
-- [ ] Identify knowledge gaps
-- [ ] Review incorrect answers
-- [ ] Practise similar questions
-- [ ] Compare performance with previous mocks
-
----
-
-# 📒 9. Mistake Notebook
-
-| Date | Subject | Topic | Mistake | Correct Concept | Revised |
-|---|---|---|---|---|---|
-| | | | | | [ ] |
-| | | | | | [ ] |
-| | | | | | [ ] |
-
-**Rule:** Never repeat the same mistake without understanding why it happened.
-
----
-
-# 🎯 10. Preparation Rules
-
-1. Understand concepts before memorising shortcuts.
-2. Practise questions independently.
-3. Avoid random resource switching.
-4. Do not skip basic Mathematics.
-5. Practise English and Reasoning daily.
-6. Revise General Awareness regularly.
-7. Solve previous-year questions.
-8. Analyse every mock test.
-9. Maintain a formula and mistake notebook.
-10. Focus on accuracy, speed and consistency.
-
-### My Learning Method
-
-**Learn → Understand → Practise → Check → Correct → Revise → Test**
-
-A topic is not complete just because a lecture is complete.
-
----
-
-# 🔗 11. Official Resources
-
-| Resource | Link |
+| Day | Primary Focus |
 |---|---|
-| Indian Air Force Official Website | https://careerairforce.gov.in/ |
-| Official AFCAT Syllabus | https://www.careerairforce.gov.in/afcat-syllabus |
-| AFCAT 01/2027 Notification | https://careerairforce.gov.in/sites/default/files/2026-11/Notification-for-AFCAT-2027.pdf |
-| AFCAT Application Portal | https://afcat.edcil.co.in/ |
+| 37 | Mathematics Formula Revision |
+| 38 | Arithmetic Problem-Solving Practice |
+| 39 | English Grammar and Vocabulary Revision |
+| 40 | Reasoning and Military Aptitude Revision |
+| 41 | General Awareness Complete Revision |
+| 42 | Full-Length Mock Test 2 + Analysis |
+| 43 | Full-Length Mock Test 3 + Analysis |
+| 44 | Full-Length Mock Test 4 + Analysis |
+| 45 | Final Revision and Examination Strategy |
 
-Additional practice resources:
-
-- [GeeksforGeeks – Verbal Reasoning](https://www.geeksforgeeks.org/aptitude/verbal-reasoning-questions-and-answers/)
-- [GeeksforGeeks – Non-Verbal Reasoning](https://www.geeksforgeeks.org/aptitude/non-verbal-reasoning-questions-and-answers/)
-
-**Note:** Use the official notification and syllabus as the final authority. Supplementary practice topics are included to strengthen preparation, not to claim that every item is separately prescribed by the IAF.
-
----
-
-# 🏁 12. Final Mission
-
-- [ ] Complete the prescribed syllabus
-- [ ] Strengthen basic Mathematics
-- [ ] Improve English comprehension and grammar
-- [ ] Develop reasoning speed
-- [ ] Complete General Awareness revision
-- [ ] Practise previous-year questions
-- [ ] Complete full-length mock tests
-- [ ] Analyse and correct mistakes
-- [ ] Complete final revision
-- [ ] Be ready for AFCAT 01/2027
+**Milestone:** Complete the final performance assessment.
 
 ---
 
-**My Goal:** To prepare systematically from beginner level, improve every day and perform confidently in AFCAT 01/2027.
+# 📖 6. Free Learning Resources
 
-*Discipline. Consistency. Accuracy. Preparation.*
+| Subject | Resource | Website |
+|---|---|---|
+| AFCAT | Official Portal | https://afcat.cdac.in/ |
+| Air Force | Indian Air Force | https://indianairforce.nic.in/ |
+| Mathematics | Khan Academy | https://www.khanacademy.org/math |
+| Mathematics | NCERT Textbooks | https://ncert.nic.in/textbook.php |
+| Reasoning | IndiaBIX | https://www.indiabix.com/ |
+| General Awareness | PIB | https://pib.gov.in/ |
+| General Studies | NCERT | https://ncert.nic.in/ |
+| Current Affairs | Sansad TV | https://sansadtv.nic.in/ |
 
-**Jai Hind! 🇮🇳**
+All essential preparation should be possible without purchasing a course or subscription.
+
+---
+
+# 🧮 7. Mathematics Learning Strategy
+
+Mathematics is the highest-priority improvement area in this preparation plan.
+
+### Learning sequence
+
+1. Understand the concept.
+2. Learn the formula.
+3. Observe a solved example.
+4. Solve five easy questions.
+5. Solve five moderate questions.
+6. Attempt examination-level questions.
+7. Record mistakes.
+8. Revise the next day.
+
+### Important formula topics
+
+- Percentage
+- Ratio and Proportion
+- Average
+- Profit and Loss
+- Simple Interest
+- Compound Interest
+- Time and Work
+- Speed, Distance and Time
+- Area and Perimeter
+- Geometry
+- Probability
+
+**Rule:** Never move to shortcuts without understanding the basic method.
+
+---
+
+# 🇬🇧 8. English Preparation Strategy
+
+Daily English practice should include:
+
+- Grammar rules
+- Vocabulary
+- Synonyms and antonyms
+- Idioms and phrases
+- One-word substitutions
+- Error detection
+- Sentence improvement
+- Reading comprehension
+
+### Vocabulary tracker
+
+| Word | Meaning | Example Sentence | Revised |
+|---|---|---|---|
+| Diligent | Hardworking | She is a diligent student. | ☐ |
+| Abundant | Available in large quantities | The region has abundant resources. | ☐ |
+| Courage | Bravery | Courage is important in difficult situations. | ☐ |
+
+Add at least 10 new words daily and revise previously learned words.
+
+---
+
+# 🧠 9. Reasoning Preparation Strategy
+
+Practise:
+
+- Analogy
+- Classification
+- Number Series
+- Alphabet Series
+- Coding-Decoding
+- Blood Relations
+- Direction Sense
+- Ranking
+- Venn Diagrams
+- Mirror Images
+- Water Images
+- Embedded Figures
+- Spatial Ability
+
+Focus on understanding the logic behind each answer instead of memorising answer patterns.
+
+---
+
+# 🌍 10. General Awareness Strategy
+
+Maintain separate notes for:
+
+1. Indian History
+2. Geography
+3. Indian Constitution
+4. General Science
+5. Defence Awareness
+6. Sports
+7. Awards
+8. Important Appointments
+9. Government Schemes
+10. National and International Current Affairs
+
+### Current Affairs Routine
+
+- Read important national news.
+- Follow defence-related developments.
+- Record important appointments.
+- Revise sports and awards.
+- Follow science and technology updates.
+
+Prioritise the current-affairs period relevant to the examination and verify facts using reliable sources.
+
+---
+
+# 📝 11. Mock Test Strategy
+
+Complete four full-length mock tests.
+
+| Mock | Preparation Stage | Objective |
+|---|---|---|
+| Mock 1 | Day 35 | Identify weak areas |
+| Mock 2 | Day 42 | Improve accuracy |
+| Mock 3 | Day 43 | Improve time management |
+| Mock 4 | Day 44 | Final readiness assessment |
+
+Use the official examination duration and marking scheme applicable to AFCAT 1 2027.
+
+### Mistake Analysis Template
+
+| Question | Subject | Mistake | Correct Concept |
+|---|---|---|---|
+| Q1 | Maths | Calculation error | Recheck arithmetic |
+| Q2 | English | Grammar error | Revise tense rules |
+| Q3 | Reasoning | Wrong pattern | Practise series |
+| Q4 | GA | Incorrect fact | Revise notes |
+
+Never take a mock test without analysing the incorrect answers.
+
+---
+
+# 📊 12. Daily Progress Tracker
+
+Use this table to track your 45-day preparation.
+
+| Day | Maths | English | Reasoning | GA | Revision | Completed |
+|---|---|---|---|---|---|---|
+| 01 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 02 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 03 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 04 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 05 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 06–10 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 11–15 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 16–20 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 21–25 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 26–30 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 31–35 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 36–40 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 41–45 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+### Daily Performance Record
+
+Record:
+
+- Questions attempted
+- Correct answers
+- Incorrect answers
+- Accuracy percentage
+- Weakest topic
+- Revision completed
+- Total study time
+
+Accuracy formula:
+
+`Accuracy = (Correct Answers / Total Questions Attempted) × 100`
+
+---
+
+# 🎯 13. Final Preparation Rules
+
+1. Study for four focused hours every day.
+2. Do not skip mathematics practice.
+3. Revise previous topics regularly.
+4. Practise questions without looking at solutions.
+5. Maintain a mistake notebook.
+6. Follow current affairs consistently.
+7. Analyse every mock examination.
+8. Avoid changing learning resources frequently.
+9. Prioritise accuracy and time management.
+10. Verify examination updates through the official AFCAT portal.
+
+---
+
+# 🏁 14. Final Goal
+
+**45 Days. 180 Hours. One Focused Preparation Journey.**
+
+The objective is to develop the knowledge, discipline, problem-solving ability and examination confidence required to compete in AFCAT 1 2027.
+
+> Consistency over motivation. Accuracy over random guessing. Understanding over memorisation.
+
+**Preparation starts with Day 1.**
+
+---
+
+## 📁 Suggested GitHub Repository Structure
+
+```text
+AFCAT-1-2027-PREPARATION/
+│
+├── README.md
+│
+├── DAY-01/
+│   ├── Mathematics.md
+│   ├── English.md
+│   ├── Reasoning.md
+│   └── General-Awareness.md
+│
+├── DAY-02/
+│
+├── DAY-03/
+│
+├── NOTES/
+│   ├── Mathematics-Formulas.md
+│   ├── English-Vocabulary.md
+│   ├── Reasoning-Shortcuts.md
+│   └── General-Awareness.md
+│
+├── MOCK-TESTS/
+│   ├── Mock-01.md
+│   ├── Mock-02.md
+│   ├── Mock-03.md
+│   └── Mock-04.md
+│
+└── PROGRESS/
+    └── Daily-Progress-Tracker.md
+```
+
+*This repository is intended for personal learning, revision, practice and preparation tracking.*
