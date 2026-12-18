@@ -29,6 +29,42 @@
 
 ## 🎯 2. Preparation Objectives
 
+### AFCAT: SCHEME OF SYLLABUS
+1. Marking Scheme is as follows: -
+
+ 1.1. Three marks will be awarded for every correct answer.
+ 1.2. One mark will be deducted for every incorrect answer.
+ 1.3. No marks for un-attempted questions.
+
+ 1.4. Normalisation of Marks would be undertaken whenever the number of
+ shifts is more than one.
+2. Air Force Common Admission Test (AFCAT). The AFCAT Question
+Paper will have 100 questions. The total time allotted for the paper is Two hours.
+Each Question Paper will have questions from the following topics: -
+2.1. English. Comprehension, Detect Error in Sentence, Sentence
+ Completion/ Filling in of correct word, Synonym/ Antonym, Cloze Test or Fill in
+ the Gaps in a paragraph, Idioms and Phrases, Analogy, Sentence Rearranging,
+ Substitution in a Sentence/ One Word Substitution. Transformation of Sentence
+ (Complex to Simple), Homonyms.
+ 2.2. General Awareness. History, Geography, Sports, National
+ & International Organisations, Art & Culture, Personalities, Environment &
+ Ecology, Indian Polity, Economy, Basic Science Based Knowledge, Science
+ & Technology, Current Affairs (National & International), Defence.
+ 2.3. Numerical Ability. Decimal Fraction, Time and Work, Average/
+ Percentage, Profit & Loss, Ratio & Proportion, Simple and Compound Interest,
+ Time & Distance and Races (Trains/ Boats & Streams), Area and Perimeter,
+ Probability, Number System & Number Series, Mixture & Allegation Rules,
+ Square & Square root/ Cube & Cube roots, HCF & LCM, Elementary
+ Mensuration, Heights and Distance, Statistics (Mean, Median and Mode),
+ Exponents and powers.
+ 2.4. Reasoning and Military Aptitude Test. Verbal and Non-Verbal
+ Reasoning
+3. Standard. The standard of Numerical Ability questions will be of
+Matriculation level. The standard of questions in other subjects will be of graduation
+level (Indian University).
+
+4. Exam paper will be in English language only
+
 This repository documents a structured 45-day preparation journey covering:
 
 - Numerical Ability
