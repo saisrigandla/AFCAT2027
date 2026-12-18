@@ -1,248 +1,230 @@
-# AFCAT 1 2027 — COMPLETE PREPARATION TRACK
+# AFCAT 1 2027 — 43 DAY SUBJECT-WISE ROADMAP
 
 **Candidate:** Saisri Gandla  
-**Preparation Start:** December 19, 2026  
-**Preparation Deadline:** January 30, 2027  
-**Examination Date:** January 31, 2027  
-**Level:** Beginner / Fresher  
-**Target:** AFCAT 1 2027 — IAF Ground Duty (Technical)  
-**Daily Study:** 2 hours during JFSD sprint; 4–5 hours afterwards.
+**Start:** 19 December 2026  
+**Last preparation day:** 30 January 2027  
+**Exam:** 31 January 2027  
+**Target:** AFCAT 1 2027 — Ground Duty Technical
+
+## 1. Daily study allocation
+
+### Until December 30 — JFSD parallel phase
+
+| Subject | Daily time |
+|---|---:|
+| Numerical Ability | 45 minutes |
+| Reasoning & Military Aptitude | 30 minutes |
+| English | 25 minutes |
+| General Awareness | 25 minutes |
+| Total | 2 hours 5 minutes |
+
+### December 31 – January 23
+
+| Subject | Daily time |
+|---|---:|
+| Numerical Ability | 90 minutes |
+| Reasoning & Military Aptitude | 60 minutes |
+| English | 60 minutes |
+| General Awareness | 45 minutes |
+| Mock/error analysis | 15 minutes |
+| Total | 4 hours 30 minutes |
+
+### January 24 – January 30
+
+4–5 hours of revision, mock examinations and weak-area correction.
 
 ---
 
-## 1. Mission
+## 2. Complete 43-day subject-wise calendar
 
-Prepare systematically for AFCAT 1 2027 through concept learning, topic-wise practice, timed tests, mock examinations and error analysis.
-
-### Subjects
-
-1. English
-2. General Awareness
-3. Numerical Ability
-4. Reasoning and Military Aptitude
-
-### Marking scheme
-
-| Answer | Marks |
-|---|---:|
-| Correct | +3 |
-| Incorrect | -1 |
-| Unattempted | 0 |
-
-Negative marking must be considered during mock tests.
-
-## 2. Current status — December 18
-
-- [ ] Complete syllabus coverage
-- [ ] Full-length mock test
-- [ ] Numerical Ability foundation
-- [ ] English grammar revision
-- [ ] General Awareness preparation
-- [ ] Reasoning and Military Aptitude preparation
-
-**Weakest area:** Mathematics.
-
-Previous exposure to individual practice questions will not be treated as complete syllabus preparation.
-
-## 3. Study allocation
-
-### December 19–30: JFSD parallel phase
-
-Daily AFCAT target: 2 hours.
-
-| Subject | Daily time |
-|---|---:|
-| Numerical Ability | 45 min |
-| Reasoning | 35 min |
-| English | 20 min |
-| General Awareness | 20 min |
-
-### December 31–January 23: Full AFCAT phase
-
-Daily target: 4–5 hours.
-
-| Subject | Daily time |
-|---|---:|
-| Numerical Ability | 90 min |
-| Reasoning and Military Aptitude | 60 min |
-| English | 60 min |
-| General Awareness | 45 min |
-| Revision / timed practice | 15 min |
-
-### January 24–30: Final revision
-
-- Full-length mock examinations.
-- Weak-topic revision.
-- Formula revision.
-- Current affairs revision.
-- Error-log correction.
-- Exam strategy.
-
-## 4. Forty-three-day topic-wise roadmap
-
-### Phase 1: Foundation — December 19–25
-
-| Date | Numerical Ability | Other subjects |
-|---|---|---|
-| Dec 19 | Number system | English basics; analogy |
-| Dec 20 | Simplification | Parts of speech; classification |
-| Dec 21 | Fractions and decimals | Tenses; coding-decoding |
-| Dec 22 | HCF and LCM | Subject-verb agreement; series |
-| Dec 23 | Percentage basics | Articles; blood relations |
-| Dec 24 | Percentage applications | Prepositions; direction sense |
-| Dec 25 | Ratio and proportion | Vocabulary; ranking and ordering |
-
-### Phase 2: Core syllabus — December 26–January 1
-
-| Date | Numerical Ability | Other subjects |
-|---|---|---|
-| Dec 26 | Average | Synonyms, antonyms; non-verbal reasoning |
-| Dec 27 | Profit and loss | Error spotting; Venn diagrams |
-| Dec 28 | Simple interest | Sentence completion; spatial ability |
-| Dec 29 | Compound interest | Idioms and phrases; puzzles |
-| Dec 30 | Time and work | Comprehension; figure series |
-| Dec 31 | Pipes and cisterns | Mixed reasoning; Indian history |
-| Jan 1 | Time, speed and distance | Geography; English revision |
-
-### Phase 3: Syllabus expansion — January 2–10
-
-| Date | Numerical Ability | Other subjects |
-|---|---|---|
-| Jan 2 | Trains and boats | Polity; statement and conclusion |
-| Jan 3 | Area and perimeter | Indian Constitution; spatial reasoning |
-| Jan 4 | Basic geometry | Physics fundamentals; analogy revision |
-| Jan 5 | Basic mensuration | Chemistry fundamentals; coding revision |
-| Jan 6 | Probability | Biology; non-verbal reasoning |
-| Jan 7 | Clocks and calendars | Defence awareness; English grammar |
-| Jan 8 | Number series | Awards, sports; reasoning mixed practice |
-| Jan 9 | Mixed arithmetic practice | Current affairs; comprehension |
-| Jan 10 | Sectional test and analysis | Revision of all four sections |
-
-### Phase 4: Practice and consolidation — January 11–17
-
-| Date | Main task |
-|---|---|
-| Jan 11 | Percentage, ratio, average and profit/loss revision |
-| Jan 12 | Time and work, speed and distance revision |
-| Jan 13 | Interest, geometry and mensuration revision |
-| Jan 14 | English grammar and vocabulary test |
-| Jan 15 | Reasoning and Military Aptitude sectional test |
-| Jan 16 | General Awareness and current affairs revision |
-| Jan 17 | Full-length mock 1 + detailed error analysis |
-
-### Phase 5: Exam readiness — January 18–23
-
-| Date | Main task |
-|---|---|
-| Jan 18 | Weak Maths topics |
-| Jan 19 | Weak Reasoning topics |
-| Jan 20 | English sectional mock |
-| Jan 21 | General Awareness sectional mock |
-| Jan 22 | Full-length mock 2 + analysis |
-| Jan 23 | Full-length mock 3 + analysis |
-
-### Phase 6: Final seven days — January 24–30
-
-| Date | Main task |
-|---|---|
-| Jan 24 | Arithmetic formulas and weak questions |
-| Jan 25 | English revision and practice |
-| Jan 26 | Reasoning and Military Aptitude revision |
-| Jan 27 | General Awareness and current affairs |
-| Jan 28 | Full-length mock 4 + analysis |
-| Jan 29 | Final weak-topic revision and short timed tests |
-| Jan 30 | Light revision, documents and exam readiness |
-
-**January 31: AFCAT examination.**
-
-This is a target sequence, not a claim that every topic can be mastered in one day. If a concept is not understood, complete its foundation before moving forward.
-
-## 5. Daily study protocol
-
-For every topic:
-
-1. Learn one concept at a time.
-2. Understand the basic rule/formula.
-3. Solve 5 examples with guidance.
-4. Solve 10 questions independently.
-5. Take a short timed test.
-6. Record incorrect answers.
-7. Reattempt incorrect questions without looking at solutions.
-
-### Daily tracker
-
-- [ ] Maths concept completed
-- [ ] Maths practice completed
-- [ ] Reasoning practice completed
-- [ ] English practice completed
-- [ ] GA/current affairs studied
-- [ ] Mistakes documented
-- [ ] Previous topic revised
-
-## 6. Error log
-
-Maintain a separate file called `ERROR_LOG.md`.
-
-| Date | Subject | Question/topic | Mistake | Correction |
+| Date | Maths | English | Reasoning | General Awareness |
 |---|---|---|---|---|
-| | Maths | | | |
-| | Reasoning | | | |
-| | English | | | |
-| | GA | | | |
+| Dec 19 | Number system | Parts of speech | Analogy | Ancient Indian history |
+| Dec 20 | Fractions | Sentence structure | Classification | Medieval history |
+| Dec 21 | Decimals | Tenses | Coding-decoding | Modern Indian history |
+| Dec 22 | HCF and LCM | Subject-verb agreement | Number series | Indian freedom movement |
+| Dec 23 | Squares and cubes | Articles | Letter series | Indian geography |
+| Dec 24 | Exponents and roots | Prepositions | Blood relations | World geography |
+| Dec 25 | Percentage | Error detection | Direction sense | Indian polity basics |
+| Dec 26 | Percentage applications | Sentence completion | Ranking and ordering | Constitution |
+| Dec 27 | Average | Synonyms | Venn diagrams | Parliament and government |
+| Dec 28 | Ratio and proportion | Antonyms | Syllogisms | Indian economy basics |
+| Dec 29 | Profit and loss | One-word substitution | Logical puzzles | Sports and awards |
+| Dec 30 | Simple interest | Idioms and phrases | Figure analogy | Important personalities |
+| Dec 31 | Compound interest | Cloze test | Non-verbal series | National organisations |
+| Jan 1 | Time and work | Comprehension | Embedded figures | International organisations |
+| Jan 2 | Pipes and cisterns | Sentence rearrangement | Spatial ability | Art and culture |
+| Jan 3 | Time and distance | Homonyms | Figure classification | Environment |
+| Jan 4 | Trains | Sentence transformation | Figure completion | Ecology |
+| Jan 5 | Boats and streams | Grammar revision | Mirror images | Basic physics |
+| Jan 6 | Mixture and alligation | Vocabulary practice | Water images | Basic chemistry |
+| Jan 7 | Area and perimeter | Error spotting practice | Paper folding | Basic biology |
+| Jan 8 | Mensuration | Comprehension practice | Paper cutting | Science and technology |
+| Jan 9 | Heights and distances | Cloze practice | Pattern recognition | Defence awareness |
+| Jan 10 | Probability | Mixed English test | Mixed reasoning test | Current affairs revision |
+| Jan 11 | Number series | Synonyms and antonyms | Coding-decoding revision | National current affairs |
+| Jan 12 | Statistics | Idioms and phrases | Blood relations revision | International current affairs |
+| Jan 13 | Clocks | Sentence completion | Direction and ranking | Defence current affairs |
+| Jan 14 | Arithmetic revision 1 | Error detection | Verbal reasoning | Indian history revision |
+| Jan 15 | Arithmetic revision 2 | Reading comprehension | Non-verbal reasoning | Geography revision |
+| Jan 16 | Geometry and mensuration | Grammar test | Spatial reasoning | Polity revision |
+| Jan 17 | Mixed maths test | English sectional test | Reasoning sectional test | Economy revision |
+| Jan 18 | Weak maths topics | Vocabulary revision | Weak reasoning topics | Science revision |
+| Jan 19 | Timed arithmetic | Comprehension and cloze | Timed reasoning | Defence revision |
+| Jan 20 | Numerical sectional test | English mock | Verbal reasoning test | Current affairs |
+| Jan 21 | Formula revision | Grammar and vocabulary | Non-verbal test | Static GK revision |
+| Jan 22 | Full maths practice | English mixed practice | Reasoning mixed practice | GA mixed practice |
+| Jan 23 | Full-length Mock 1 | Mock analysis | Mock analysis | Mock analysis |
+| Jan 24 | Weak maths topics | Weak English topics | Weak reasoning topics | Weak GA topics |
+| Jan 25 | Arithmetic timed test | Full English revision | Verbal revision | History and polity |
+| Jan 26 | Mensuration and geometry | English timed test | Non-verbal revision | Geography and economy |
+| Jan 27 | Formula revision | Grammar revision | Reasoning timed test | Science and defence |
+| Jan 28 | Full-length Mock 2 | Error analysis | Error analysis | Error analysis |
+| Jan 29 | Weak-topic correction | Vocabulary revision | Figure practice | Current affairs revision |
+| Jan 30 | Light formula revision | Light English revision | Light reasoning revision | Light GA revision |
 
-Classify mistakes:
+**Note:** All four subjects must be studied daily where possible. The table identifies the primary topic of each day; it does not mean other subjects are ignored.
 
-- Concept not understood.
-- Calculation error.
-- Misread question.
-- Time pressure.
-- Guessing.
-- Forgot formula or fact.
+---
 
-## 7. Free resources
+## 3. Subject-wise completion trackers
 
-- AFCAT official website: https://afcat.edcil.co.in/
-- NCERT textbooks: https://ncert.nic.in/
-- PIB: https://pib.gov.in/
-- Indian Air Force: https://indianairforce.nic.in/
-- Previous-year papers and practice: use reliable free AFCAT preparation resources.
+### Numerical Ability
 
-Verify the latest official syllabus, eligibility and examination instructions from the official AFCAT notification.
+- [ ] Number system
+- [ ] Fractions and decimals
+- [ ] HCF and LCM
+- [ ] Squares, cubes, roots and exponents
+- [ ] Percentage
+- [ ] Average
+- [ ] Ratio and proportion
+- [ ] Profit and loss
+- [ ] Simple interest
+- [ ] Compound interest
+- [ ] Time and work
+- [ ] Pipes and cisterns
+- [ ] Time and distance
+- [ ] Trains
+- [ ] Boats and streams
+- [ ] Mixture and alligation
+- [ ] Area and perimeter
+- [ ] Elementary mensuration
+- [ ] Heights and distances
+- [ ] Probability
+- [ ] Statistics
+- [ ] Number series
+- [ ] Clocks
 
-## 8. Mock examination strategy
+### English
 
-Target at least four full-length mock examinations before the exam.
+- [ ] Reading comprehension
+- [ ] Error detection
+- [ ] Sentence completion
+- [ ] Synonyms
+- [ ] Antonyms
+- [ ] Cloze test
+- [ ] Idioms and phrases
+- [ ] Analogy
+- [ ] Sentence rearrangement
+- [ ] One-word substitution
+- [ ] Sentence transformation
+- [ ] Homonyms
 
-For each mock, record:
+### General Awareness
 
-- Attempted questions.
+- [ ] Ancient history
+- [ ] Medieval history
+- [ ] Modern history
+- [ ] Indian freedom movement
+- [ ] Indian geography
+- [ ] World geography
+- [ ] Sports
+- [ ] National organisations
+- [ ] International organisations
+- [ ] Art and culture
+- [ ] Important personalities
+- [ ] Environment and ecology
+- [ ] Indian polity
+- [ ] Indian economy
+- [ ] Basic physics
+- [ ] Basic chemistry
+- [ ] Basic biology
+- [ ] Science and technology
+- [ ] National current affairs
+- [ ] International current affairs
+- [ ] Defence awareness
+
+### Reasoning and Military Aptitude
+
+- [ ] Analogy
+- [ ] Classification
+- [ ] Coding-decoding
+- [ ] Number series
+- [ ] Letter series
+- [ ] Blood relations
+- [ ] Direction sense
+- [ ] Ranking and ordering
+- [ ] Venn diagrams
+- [ ] Syllogisms
+- [ ] Logical puzzles
+- [ ] Statement and conclusion
+- [ ] Figure analogy
+- [ ] Figure classification
+- [ ] Figure series
+- [ ] Embedded figures
+- [ ] Spatial ability
+- [ ] Mirror images
+- [ ] Water images
+- [ ] Paper folding and cutting
+- [ ] Pattern recognition
+
+---
+
+## 4. Daily question targets
+
+| Subject | Minimum daily practice |
+|---|---:|
+| Maths | 10–15 questions |
+| Reasoning | 10–15 questions |
+| English | 10 questions |
+| GA | 10–15 factual questions |
+
+These are starting targets. Increase them after accuracy improves.
+
+## 5. Weekly performance review
+
+Every seven days, record:
+
+- Topics completed.
+- Questions attempted.
 - Correct answers.
 - Incorrect answers.
-- Unattempted questions.
-- Section-wise accuracy.
-- Time spent.
-- Topics requiring revision.
+- Accuracy percentage.
+- Weakest five topics.
+- Topics requiring another lesson.
 
-Score calculation:
+## 6. Official exam information
 
-`Score = (Correct × 3) - (Incorrect × 1)`
+- Exam: AFCAT 01/2027
+- Date: 31 January 2027
+- Duration: 2 hours
+- Questions: 100
+- Maximum marks: 300
+- Correct: +3
+- Incorrect: -1
+- Unattempted: 0
+- Numerical Ability standard: Matriculation
+- Other subjects: Graduation level
 
-Do not focus only on the score. Focus on why marks were lost.
+Official syllabus: https://careerairforce.gov.in/afcat-syllabus
 
-## 9. Final success criteria
-
-- [ ] All major syllabus topics covered once.
-- [ ] Weak Maths concepts revised.
-- [ ] English grammar and vocabulary practised.
-- [ ] Reasoning speed improved.
-- [ ] General Awareness notes revised.
-- [ ] Four full mocks attempted and analysed.
-- [ ] Formula and error logs revised.
-- [ ] Exam-day preparation completed.
-
-**Mission:** Improve accuracy, speed, conceptual understanding and examination discipline.
+Official notification: https://careerairforce.gov.in/sites/default/files/2026-11/Notification-for-AFCAT-2027.pdf
 
 ---
 
-*Understand → Practise → Test → Analyse → Improve.*
+**Preparation principle:**
+
+Learn one topic → Solve questions → Take a timed test → Analyse mistakes → Revise.
+
+Do not mark a topic complete until you can solve questions independently.
 
