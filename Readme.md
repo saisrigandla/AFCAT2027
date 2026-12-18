@@ -29,43 +29,94 @@
 
 ## 🎯 2. Preparation Objectives
 
-### AFCAT: SCHEME OF SYLLABUS
-1. Marking Scheme is as follows: -
+### 2.1. AFCAT Official Scheme of Syllabus
 
- 1.1. Three marks will be awarded for every correct answer.
- 1.2. One mark will be deducted for every incorrect answer.
- 1.3. No marks for un-attempted questions.
+#### 2.1.1. Marking Scheme
 
- 1.4. Normalisation of Marks would be undertaken whenever the number of
- shifts is more than one.
-2. Air Force Common Admission Test (AFCAT). The AFCAT Question
-Paper will have 100 questions. The total time allotted for the paper is Two hours.
-Each Question Paper will have questions from the following topics: -
-2.1. English. Comprehension, Detect Error in Sentence, Sentence
- Completion/ Filling in of correct word, Synonym/ Antonym, Cloze Test or Fill in
- the Gaps in a paragraph, Idioms and Phrases, Analogy, Sentence Rearranging,
- Substitution in a Sentence/ One Word Substitution. Transformation of Sentence
- (Complex to Simple), Homonyms.
- 2.2. General Awareness. History, Geography, Sports, National
- & International Organisations, Art & Culture, Personalities, Environment &
- Ecology, Indian Polity, Economy, Basic Science Based Knowledge, Science
- & Technology, Current Affairs (National & International), Defence.
- 2.3. Numerical Ability. Decimal Fraction, Time and Work, Average/
- Percentage, Profit & Loss, Ratio & Proportion, Simple and Compound Interest,
- Time & Distance and Races (Trains/ Boats & Streams), Area and Perimeter,
- Probability, Number System & Number Series, Mixture & Allegation Rules,
- Square & Square root/ Cube & Cube roots, HCF & LCM, Elementary
- Mensuration, Heights and Distance, Statistics (Mean, Median and Mode),
- Exponents and powers.
- 2.4. Reasoning and Military Aptitude Test. Verbal and Non-Verbal
- Reasoning
-3. Standard. The standard of Numerical Ability questions will be of
-Matriculation level. The standard of questions in other subjects will be of graduation
-level (Indian University).
+The AFCAT examination follows the marking scheme below:
 
-4. Exam paper will be in English language only
+| Response Type | Marks |
+|---|---:|
+| Correct Answer | +3 Marks |
+| Incorrect Answer | −1 Mark |
+| Unattempted Question | 0 Marks |
 
-This repository documents a structured 45-day preparation journey covering:
+**Normalization:** Normalization of marks will be undertaken whenever the examination is conducted in multiple shifts.
+
+#### 2.1.2. Examination Pattern
+
+| Particular | Details |
+|---|---|
+| Examination | Air Force Common Admission Test (AFCAT) |
+| Total Questions | 100 |
+| Total Duration | 2 Hours |
+| Examination Language | English |
+| Numerical Ability Standard | Matriculation Level |
+| Other Subjects Standard | Graduation Level (Indian University) |
+
+#### 2.1.3. Subjects and Syllabus
+
+**1. English**
+
+- Comprehension
+- Detect Error in Sentence
+- Sentence Completion / Filling in the Correct Word
+- Synonyms and Antonyms
+- Cloze Test / Fill in the Gaps in a Paragraph
+- Idioms and Phrases
+- Analogy
+- Sentence Rearranging
+- Substitution in a Sentence / One Word Substitution
+- Transformation of Sentence (Complex to Simple)
+- Homonyms
+
+**2. General Awareness**
+
+- History
+- Geography
+- Sports
+- National and International Organisations
+- Art and Culture
+- Personalities
+- Environment and Ecology
+- Indian Polity
+- Economy
+- Basic Science-Based Knowledge
+- Science and Technology
+- Current Affairs (National and International)
+- Defence
+
+**3. Numerical Ability**
+
+- Decimal Fraction
+- Time and Work
+- Average and Percentage
+- Profit and Loss
+- Ratio and Proportion
+- Simple and Compound Interest
+- Time and Distance
+- Races (Trains / Boats and Streams)
+- Area and Perimeter
+- Probability
+- Number System and Number Series
+- Mixture and Allegation Rules
+- Square and Square Root / Cube and Cube Roots
+- HCF and LCM
+- Elementary Mensuration
+- Heights and Distance
+- Statistics (Mean, Median and Mode)
+- Exponents and Powers
+
+**4. Reasoning and Military Aptitude Test**
+
+- Verbal Reasoning
+- Non-Verbal Reasoning
+
+---
+
+### 2.2. 45-Day Preparation Objectives
+
+This repository documents a structured 45-day AFCAT 1 2027 preparation journey covering the following areas:
 
 - Numerical Ability
 - Verbal Ability in English
@@ -77,22 +128,21 @@ This repository documents a structured 45-day preparation journey covering:
 - Mock Tests
 - Performance Analysis
 
-### Expected outcomes
+### 2.3. Expected Learning Outcomes
 
-By the end of this preparation sprint, the objective is to:
+By the end of this 45-day preparation sprint, the objectives are to:
 
-1. Develop mathematical fundamentals from zero.
-2. Improve English grammar and vocabulary.
-3. Develop logical and analytical reasoning.
-4. Build General Awareness.
-5. Improve speed and accuracy.
-6. Understand AFCAT examination strategy.
-7. Identify and improve weak areas.
-8. Develop confidence through mock examinations.
+1. Develop strong mathematical fundamentals from the basics.
+2. Improve English grammar, comprehension, and vocabulary.
+3. Strengthen logical and analytical reasoning skills.
+4. Build knowledge of General Awareness and Defence-related topics.
+5. Improve speed, accuracy, and time management.
+6. Understand effective AFCAT examination strategies.
+7. Identify weak areas through regular assessments and performance analysis.
+8. Build examination confidence through consistent practice and mock tests.
 
-> Note: Completing this 45-day plan does not guarantee AFCAT qualification or selection. Consistent practice and continued revision are essential.
+> **Disclaimer:** Completion of this 45-day preparation plan does not guarantee AFCAT qualification or selection. Consistent practice, revision, and further preparation are essential for improving performance.
 
----
 
 ## 📚 3. AFCAT Examination Subjects
 
