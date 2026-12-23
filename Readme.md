@@ -93,7 +93,7 @@
 
 - [ ] Number system
 - [ ] Fractions and decimals
-- [ ] HCF and LCM
+- [x] HCF and LCM 
 - [ ] Squares, cubes, roots and exponents
 - [ ] Percentage
 - [ ] Average
