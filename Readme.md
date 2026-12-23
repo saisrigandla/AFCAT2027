@@ -91,7 +91,7 @@
 
 ### Numerical Ability
 
-- [ ] Number system
+- [x] Number system
 - [ ] Fractions and decimals
 - [x] HCF and LCM 
 - [ ] Squares, cubes, roots and exponents
