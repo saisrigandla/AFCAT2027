@@ -92,7 +92,8 @@
 ### Numerical Ability
 
 - [x] Number system
-- [ ] Fractions and decimals
+- [x] Fractions
+- [ ] decimals
 - [x] HCF and LCM 
 - [ ] Squares, cubes, roots and exponents
 - [ ] Percentage
