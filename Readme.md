@@ -96,7 +96,7 @@
 - [x] decimals
 - [x] HCF and LCM 
 - [x] Squares and Cubes
-- [ ] Roots and Exponents
+- [x] Roots and Exponents
 - [ ] Percentage
 - [ ] Average
 - [ ] Ratio and proportion
