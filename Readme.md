@@ -1,563 +1,361 @@
-AFCAT 1 2027 --- 30-Day Focused Preparation Roadmap
-Preparation window: 1--30 January 2027
-Exam date: 31 January 2027
-Study target: 4 focused hours per day
-Mock-test window: 25--30 January (six full-length mocks)
-Scope: AFCAT written examination only
-Planning rule: This is a syllabus-based preparation plan, not a
-claim that the listed topics have a verified seven-year chapter
-frequency. Publicly available older papers are often memory-based. Do
-not treat them as authenticated official papers.
-
-1. Exam structure
-  Section                             Official syllabus scope
-  English                             Comprehension, error detection,
-sentence completion,
-synonyms/antonyms, cloze test,
-idioms/phrases, analogy, sentence
-rearrangement, one-word
-substitution, sentence
-transformation, homonyms
-
-  General Awareness                   History, Geography, Sports,
-Organisations, Art & Culture,
-Personalities, Environment, Indian
-Polity, Economy, Basic Science,
-Science & Technology, Current
-Affairs, Defence
-
-  Numerical Ability                   Decimal fractions, Time & Work,
-Average/Percentage, Profit & Loss,
-Ratio & Proportion, SI/CI, Time &
-Distance, trains/boats,
-Area/Perimeter, Probability, Number
-System/Series, Mixture &
-Alligation, square/cube roots,
-HCF/LCM, mensuration, heights &
-distances, statistics,
-exponents/powers
-Reasoning & Military Aptitude       Verbal and non-verbal reasoning
-Pattern: 100 questions · 300 marks · 2 hours · +3 correct · −1
-incorrect · 0 unattempted.
-
-Official reference: IAF AFCAT
-syllabus · AFCAT 01/2027
-notification
-2. Priority system
-Priority is based on syllabus coverage, prerequisite value, and the
-limited preparation window. It is not a statistical PYQ frequency
-ranking.
-  Priority                Meaning                 Action
-  P1 --- Must master  Core concepts and       Watch a focused
-high-utility            lecture, make a
-foundations             one-page note, solve
-25--40 questions
-
-  P2 --- Must           Important syllabus      Learn the method, solve
-practise              topics that need        15--25 questions
-question exposure       
-P3 --- Quick          Smaller or broader      Learn basic
-coverage              topics; avoid spending  rules/facts, solve
-excessive time          10--15 questions
-Your starting position
-- Numerical Ability: fractions, decimals, squares/cubes, exponents
-  and HCF/LCM have been introduced. Revise and test them; do not
-  restart from zero. Percentages and applications need focused
-  teaching.
-- Reasoning: analogy and coding-decoding have been practised.
-  Revise them and expand to series, classification, directions, blood
-  relations and non-verbal types.
-- English: use the schedule below as a structured coverage plan;
-  test grammar before assuming mastery.
-- General Awareness: STARTING FROM ZERO for this plan. No GA
-  topic is marked as revision. Build basic notes from the first day.
-3. Daily time budget --- 4 hours
-  Block                                         Time Required output
-  Numerical Ability                           70 min Concept + timed questions
-
-  Reasoning & Military                        45 min Pattern practice
-Aptitude                                           
-
-  English                                     45 min Grammar/vocabulary/reading
-questions
-
-  General Awareness                           60 min Learn one defined topic and
-make short notes
-
-  Daily error review                          20 min Correct mistakes; update
-error log
-Total                              240 min 4 hours
-Lecture rule: Do not spend the whole block watching videos. Watch
-only the assigned topic/chapters. Pause and solve examples yourself. If
-a lecture is long, use the chapter timestamp listed below.
-4. Topic-wise video library
-Use these as teaching resources, not as evidence of official question
-frequency. The chapter links below jump to the relevant part of the
-video.
-A. Numerical Ability
-Main AFCAT maths lecture: DEFENCE MANIA --- Complete AFCAT 1 2026
-Maths
-  Topic                   Priority                Lecture link / timestamp
-  Percentage and          P1                  03:30 ---
-percentage applications                         Percentage
 
-  Ratio and proportion    P1                  03:15:30 ---
-Ratio
+# AFCAT 1 2027 — 30-Day Focused Preparation Roadmap
 
-  Profit and loss         P1                  04:30:59 --- Profit &
-Loss
+**Preparation:** 1–30 January 2027  
+**Exam Date:** 31 January 2027  
+**Daily Study:** 4 Hours  
+**Mock Tests:** 25–30 January 2027  
+**Target:** IAF Technical Ground Duty
 
-  Average                 P1                  06:37:43 ---
-Average
+> **Preparation principle:** No random topics. Follow the daily sequence, complete the assigned concepts, practise questions and analyse mistakes.
 
-  Time and work           P1                  08:18:20 --- Time &
-Work
+---
 
-  Time, speed and         P1                  10:03:13 --- Speed &
-distance                                        Distance
+## 1. AFCAT Exam Pattern
 
-  Number system           P1                  10:56:46 --- Number
-System
+| Particular | Details |
+|---|---|
+| Total Questions | 100 |
+| Maximum Marks | 300 |
+| Duration | 2 Hours |
+| Correct Answer | +3 |
+| Incorrect Answer | -1 |
+| Unattempted | 0 |
+| Sections | English, General Awareness, Numerical Ability, Reasoning & Military Aptitude |
 
-  Simple and compound     P2                  09:18:07 ---
-interest                                        SI ·
-09:33:56 ---
-CI
-
-  Mixture and alligation  P2                  07:21:02 ---
-Mixture
+Official syllabus: https://careerairforce.gov.in/afcat-syllabus
 
-  Probability             P2                  01:24:33 ---
-Probability
+---
 
-  Heights and distances   P2                  06:04:22 --- Heights &
-Distance
+## 2. Priority Classification
+
+| Priority | Meaning | Required Action |
+|---|---|---|
+| P1 — High | Essential concepts and foundations | Watch lecture + solve 25–40 questions |
+| P2 — Medium | Important syllabus coverage | Watch/learn concept + solve 15–25 questions |
+| P3 — Low | Smaller topics or quick coverage | Learn basics + solve 10–15 questions |
 
-  Mensuration:            P2                  AFCAT 2 2026 maths marathon --- mensuration chapter at
-area/perimeter/volume                           6:44:30
-
-  Squares, cubes, roots,  P1 revision         AFCAT maths marathon
-HCF/LCM, exponents                              --- use only the relevant explanations; then solve from your notes
+**Important:** Priority is based on syllabus coverage, prerequisite value and available preparation time. It is not a verified seven-year PYQ frequency ranking.
 
-  Statistics: mean,       P2                  AFCAT 2 2026 maths
-median, mode                                    marathon --- locate
-the statistics segment if needed; practise the three definitions
-and direct calculations
-Clocks / races / boats  P3                  Use the AFCAT 2 2026 maths
-and streams                                     marathon for targeted
-revision
-Important: These are long-form marathons. Do not watch them from
-beginning to end. Use only the linked chapter for the topic assigned
-that day.
-B. Reasoning & Military Aptitude
-Main revision lecture: DEFENCE MANIA --- Complete Reasoning for
-AFCAT 2 2026
-  Topic                   Priority                Lecture link / timestamp
-  Direction sense         P1                  02:19
-
-  Coding-decoding         P1                  01:05:14
-
-  Blood relations         P1                  02:25:00
-
-  Number series / missing P1                  03:41:49
-number                                          
-
-  Ranking                 P2                  04:40:45
-
-  Venn diagrams           P2                  05:01:32
-
-  Analogy                 P1 revision         05:35:13
-
-  Figure/picture          P2                  05:39:00
-completion                                      
-Classification, series  P2                  Complete reasoning
-and other non-verbal                            lecture --- select
-types                                           the relevant chapter; practise from question sets
-Additional focused lessons: - AFCAT Coding-Decoding ---
-airGurukul -
-AFCAT Analogy ---
-airGurukul
-C. English
-  Topic                   Priority                Lecture
-  Subject--verb agreement P1                  AFCAT English SVA ---
-airGurukul
-
-  Error detection         P1                  AFCAT error detection ---
-airGurukul
-
-  Tenses                  P1                  Tenses revision video
-
-  Articles                P1                  Articles: A, An, The
-
-  Prepositions            P1                  Prepositions: in/on/at
-
-  Synonyms and antonyms   P2                  AFCAT English video lessons
-
-  Idioms and phrases      P2                  AFCAT English video lessons
-
-  Cloze test and          P2                  Cloze, para-jumble and comprehension lessons
-comprehension                                   
-
-  Sentence rearrangement  P2                  Para-jumbling lesson list
-One-word substitution   P3                  AFCAT English lesson collection
-and homonyms
-D. General Awareness --- begin from zero
-Do not treat GA as revision. Learn the basics and make a short notebook.
-For factual updates, verify from primary sources rather than relying
-only on coaching videos.
-  Topic                   Priority                Reliable study source
-  Indian Constitution:    P1                  Constitution of India --- Legislative
-Preamble, rights,                               Department
-duties, DPSP                                    
-
-  President, PM,          P1                  Know India --- Government of
-Parliament, Supreme                             India
-Court, constitutional
-bodies                                          
-
-  Modern history: 1857,   P1                  NCERT textbooks
-Congress, major
-movements, independence                         
-
-  Indian geography:       P1                  NCERT textbooks
-states, rivers,
-mountains, climate,
-soils                                           
-
-  Indian Air Force:       P1                  Indian Air Force official
-commands, aircraft                              website
-roles, ranks, bases                             
-
-  Army and Navy:          P1                  Indian Army · Indian
-commands, roles, ranks,                         Navy
-major platforms                                 
-
-  Missiles, defence       P1                  DRDO official website
-systems, DRDO,
-indigenous technology                           
-
-  Defence exercises,      P1                  Press Information Bureau --- Defence
-operations and
-appointments                                    
-
-  Basic physics,          P2                  NCERT textbooks
-chemistry and biology                           
-
-  Economy: basic terms,   P2                  RBI --- education resources
-inflation, GDP, banking                         
-
-  Organisations, sports,  P2                  PIB · Know
-awards, personalities,                          India
-environment, art and
-culture                                         
-Current affairs:        P1                  PIB --- maintain a dated daily note
-national, international
-and defence
-Video guidance for GA: I have not inserted guessed individual
-YouTube video URLs. Use these exact topic searches to choose one recent,
-complete lesson from a reputable defence-exam educator, then cross-check
-facts with the official sources in the table: - AFCAT Indian Polity
-topic lecture
-search -
-AFCAT Modern Indian History topic lecture
-search -
-AFCAT Indian Geography topic lecture
-search -
-AFCAT Defence Awareness topic lecture
-search -
-AFCAT Basic Science topic lecture
-search
-5. Day-by-day plan: 1--24 January
-Every day: complete the four subject blocks in the daily time
-budget. The table specifies the exact topic for each block. Use the
-lecture links above only for the day's assigned topics.
-  Date           Numerical Ability   Reasoning --- 45  English --- 45  General Awareness
---- 70 min          min               min             --- 60 min
-  Jan 1      Fractions,          Analogy and       Parts of speech Start from
-decimals,           classification    and sentence    zero:
-squares/cubes and   (P1)          basics (P1) Constitution
-exponents:                                            overview, Preamble
-diagnostic revision                                   and key terms
-(P1)                                              (P1)
-
-  Jan 2      Percentage meaning; Number and        Subject--verb   Fundamental
-fraction ↔          alphabet series   agreement rules Rights, Duties and
-percentage          (P1)          (P1)        DPSP (P1)
-conversion (P1)                                   
-
-  Jan 3      Percentage          Coding-decoding   Tenses:         President,
-increase/decrease   (P1)          present, past,  Vice-President,
-and applications                      future (P1) Prime Minister and
-(P1)                                              Council of
-Ministers (P1)
-
-  Jan 4      Ratio and           Blood relations   Articles and    Parliament: Lok
-proportion (P1) (P1)          determiners     Sabha, Rajya
-(P1)        Sabha, bills and
-law-making
-(P1)
-
-  Jan 5      Average: basic and  Direction sense   Prepositions    Supreme Court,
-combined average    (P1)          (P1)        High Courts and
-(P1)                                              constitutional
-bodies (P2)
-
-  Jan 6      Number system,      Ranking and order Error           Modern history:
-divisibility, HCF   (P2)          detection:      1857, causes and
-and LCM (P1)                      basic grammar   consequences
-(P1)        (P1)
-
-  Jan 7      Mixed test:         Week 1 mixed      Grammar test:   Indian National
-fractions,          timed set         SVA, tenses,    Congress and early
-percentage, ratio,                    articles,       nationalism
-average (P1)                      prepositions    (P1)
-
-  Jan 8      Profit, loss and    Venn diagrams     Synonyms and    Swadeshi, Home
-discount (P1)   (P2)          antonyms        Rule and major
-(P2)        freedom movement
-milestones
-(P1)
-
-  Jan 9      Simple interest and Non-verbal figure Idioms and      Non-Cooperation,
-compound interest   series (P2)   phrases         Civil Disobedience
-(P2)                              (P2)        and Quit India
-(P1)
-
-  Jan 10     Time and work       Mirror and water  One-word        Indian geography:
-(P1)            images (P2)   substitution    states, capitals,
-(P2)        neighbouring
-countries (P1)
-
-  Jan 11     Time, speed and     Figure            Sentence        Rivers, dams,
-distance; unit      classification    completion      mountains and
-conversion (P1) (P2)          (P2)        passes (P1)
-
-  Jan 12     Trains; boats and   Paper             Cloze test      Climate, monsoon,
-streams (P2)    folding/cutting   (P2)        soils and crops
-and embedded                      (P2)
-figures (P2)                  
-
-  Jan 13     Mixture and         Mixed verbal      Reading         IAF basics: role,
-alligation (P2) reasoning         comprehension   commands, ranks
-(P1)          (P2)        and aircraft
-categories
-(P1)
-
-  Jan 14     Week 2 numerical    Week 2 reasoning  English         Indian Army and
-sectional test +    sectional test    sectional test  Navy: roles,
-corrections                                           commands and ranks
-(P1)
-
-  Jan 15     Area, perimeter and Analogy and       Sentence        Missiles and
-basic mensuration   classification    rearrangement   defence systems:
-(P2)            speed drill       (P2)        categories, roles,
-(P1)                          DRDO (P1)
-
-  Jan 16     Probability         Series and        Homonyms and    Defence exercises,
-(P2)            missing number    confusing words services and major
-(P1)          (P3)        defence
-organisations
-(P1)
-
-  Jan 17     Statistics: mean,   Blood relations,  Grammar error   Basic physics:
-median, mode        directions and    correction      units, motion,
-(P2)            ranking mixed set (P1)        force, energy,
-(P1)                          light and sound
-(P2)
-
-  Jan 18     Square roots, cube  Non-verbal mixed  Vocabulary      Basic chemistry:
-roots and           practice (P2) revision and    elements,
-exponents; formula                    cloze (P2)  compounds,
-revision (P1)                                     acids/bases and
-everyday chemistry
-(P2)
-
-  Jan 19     Heights and         Venn diagrams and Comprehension   Basic biology:
-distances; basic    logical reasoning timed practice  human body,
-trigonometric       (P2)          (P2)        nutrition,
-ratios (P2)                                       diseases and cells
-(P2)
-
-  Jan 20     Clocks and number   Military aptitude One-word        Economy basics:
-series; revise weak mixed questions   substitution,   GDP, inflation,
-arithmetic          (P1)          idioms and      budget, banking
-(P3/P1)                           synonyms        and RBI (P2)
-revision
-(P2)        
-
-  Jan 21     Full numerical      Full reasoning    Full English    Sports, awards,
-sectional test +    sectional test    sectional test  organisations,
-detailed correction                                   personalities,
-art/culture and
-environment
-(P2)
-
-  Jan 22     Rework only wrong   Rework wrong      Rework grammar  Current affairs
-numerical topics;   reasoning types   mistakes; 1     and defence
-30-question mixed                     comprehension   updates: make
-drill                                                 dated notes from
-PIB (P1)
-
-  Jan 23     Timed mixed         Timed mixed       Timed English   Revise polity,
-arithmetic:         reasoning set     mixed set       modern history,
-percentage, ratio,                                    geography and
-average, P&L, work,                                   Defence Awareness
-speed (P1)                                        notes
-Jan 24     Formula sheet +     Reasoning         Grammar rules + GA notebook
-25-question mixed   formula/pattern   25 questions    revision; test
-test                sheet + 25                        yourself without
-questions                         looking at notes
-Daily completion checklist
-- [ ] Watched only the assigned lecture segment, if needed.
-- [ ] Solved questions without looking at the solution first.
-- [ ] Recorded wrong answers and why they were wrong.
-- [ ] Made short GA notes in my own words.
-- [ ] Revised yesterday's mistakes for at least 10 minutes.
-6. Full-length mock series: 25--30 January
-Do not schedule new syllabus chapters during these six days. Use one
-full mock per day under the official 2-hour limit.
-  Date                    Test                    Main diagnostic focus
-  Jan 25              Mock 1 --- baseline     Find weak sections and
-time-management
-problems
-
-  Jan 26              Mock 2                  Reduce avoidable
-negative marks
-
-  Jan 27              Mock 3                  Numerical accuracy and
-reasoning speed
-
-  Jan 28              Mock 4                  English accuracy and GA
-recall
-
-  Jan 29              Mock 5                  Apply a stable section
-order and time strategy
-Jan 30              Mock 6 --- final        Final check; light
-rehearsal               revision only
-afterwards
-Four-hour mock-day routine
-  Activity                                               Time
-  Full mock under exam conditions                     120 min
-Review all wrong and unattempted questions           45 min
-Re-solve questions without seeing solutions          25 min
-Revise weak concepts/formulas/facts                  30 min
-Record score, accuracy and next action               20 min
-Total                                       240 min
-Mock score tracker
-  Date           Correct        Wrong   Unattempted  Score (3C − Main
-W) weakness
-  Jan 25                                                         
-
-  Jan 26                                                         
-
-  Jan 27                                                         
-
-  Jan 28                                                         
-
-  Jan 29                                                         
-Jan 30
-Do not chase a target score by guessing. Compare your own mock
-results, accuracy and recurring error types. Use the review to decide
-which concepts need a final 20-minute revision.
-7. Exam strategy and time management
-A practical starting strategy for a 120-minute paper:
-1. First pass: answer questions you can solve confidently and quickly.
-2. Mark time-consuming questions for a second pass.
-3. Do not spend several minutes stuck on one arithmetic problem.
-4. Attempt uncertain questions only after eliminating options and
-   assessing the risk of a −1 penalty.
-5. Reserve the final few minutes to review marked questions and ensure
-   answers are saved.
-A possible section-time budget to test during mocks (not an official
-rule):
-
-  Section                           Starting time budget
-  English                                         20 min
-General Awareness                               15 min
-Numerical Ability                               35 min
-Reasoning & Military Aptitude                   35 min
-Final review / buffer                           15 min
-Total                                  120 min
-
-Change the order and time allocation only after comparing mock
-performance. The best strategy is the one that gives you the strongest
-accurate score.
-8. Tricks, tips and non-negotiable rules
-Numerical Ability
-- Memorise fraction--percentage equivalents: 1/2 = 50%, 1/4 = 25%, 1/5
-  = 20%, 1/8 = 12.5%, 3/4 = 75%.
-- For percentage change, identify the original/base value before
-  calculating.
-- In ratio questions, convert the ratio into total parts first.
-- For average, use: total = average × number of items.
-- In time and work, convert work rates into "work per day" before
-  combining workers.
-- In speed questions, keep units consistent: km/h and m/s must not be
-  mixed.
-- Write the formula before substituting values. This prevents
-  avoidable calculation errors.
-- Do not memorise shortcuts before understanding the basic method.
-Reasoning
-- For coding-decoding, write alphabet positions (A=1 ... Z=26) and
-  check forward/backward shifts.
-- For blood relations, draw a small family tree; do not solve long
-  statements mentally.
-- For directions, draw N/E/S/W and update the position after each
-  turn.
-- For series, check differences first, then alternate positions,
-  squares/cubes and multiplication.
-- For non-verbal questions, compare rotation, reflection, number of
-  elements and shading systematically.
-English
-- In error detection, check subject--verb agreement, tense, articles,
-  prepositions and pronoun reference in that order.
-- Learn vocabulary in context; write one example sentence for each new
-  word.
-- In comprehension, read the question first, then locate evidence in
-  the passage.
-- In cloze tests, check grammar and meaning together. Do not choose a
-  word only because it "sounds right."
-General Awareness
-- Since GA starts from zero, make compact notes: fact → one-line
-  explanation → source/date.
-- For Defence Awareness, organise facts by service: IAF, Army, Navy,
-  DRDO and joint exercises.
-- Separate current facts from static facts. Recheck appointments,
-  exercises and recent acquisitions close to the exam.
-- Avoid forwarding-message facts and unverified social-media lists.
-  Cross-check defence claims with IAF, Army, Navy, DRDO or PIB.
-- Revise GA notes every third day; do not keep collecting facts
-  without testing recall.
-Study discipline
-- One lecture per concept is enough unless you genuinely cannot solve
-  basic questions afterwards.
-- After each lecture, solve at least 15 questions before moving on.
-- Maintain one error notebook for all four sections.
-- On Jan 24, stop adding new material. From Jan 25 onward, mocks and
-  corrections only.
-- On Jan 30, finish early and sleep properly. Do not study all night.
-9. Official links and source discipline
-- Indian Air Force --- AFCAT
-  syllabus
-- AFCAT official portal
-- AFCAT practice test
-- Indian Air Force
-- Indian Army
-- Indian Navy
-- DRDO
-- Press Information Bureau
-- NCERT textbooks
-PYQ integrity: An official IAF model paper is an official model
-paper, not an actual previous-year examination paper. A coaching-site
-PDF labelled "official" is not automatically IAF-authenticated. Keep
-memory-based papers separate and use them only for extra practice.
-10. Final commitment
-The objective is not to finish every video or collect hundreds of PDFs.
-The objective is to:
-1. Cover the specified syllabus topics in the order above.
-2. Solve questions every day.
-3. Build GA knowledge from the basics.
-4. Identify and correct repeated mistakes.
-5. Complete six full-length mocks between 25 and 30 January.
-Daily rule: Learn → Solve → Check → Correct → Revise.
+### Current Preparation Status
+
+| Subject | Current Status |
+|---|---|
+| Numerical Ability | Fractions, decimals, squares, cubes, exponents and HCF/LCM introduced. Percentage applications need focused preparation. |
+| Reasoning | Analogy and coding-decoding practised. Other patterns need coverage and revision. |
+| English | Follow the scheduled grammar and vocabulary sequence. |
+| General Awareness | Starting from ZERO. Every topic below is new learning, not revision. |
+
+---
+
+## 3. Daily Study Timetable — 4 Hours
+
+| Subject | Time |
+|---|---:|
+| Numerical Ability | 70 minutes |
+| Reasoning & Military Aptitude | 45 minutes |
+| English | 45 minutes |
+| General Awareness | 60 minutes |
+| Error Review | 20 minutes |
+| **Total** | **240 minutes** |
+
+**Lecture rule:** Watch only the assigned topic. Do not spend the entire study session watching videos. Pause the lecture, solve examples independently and practise questions.
+
+---
+
+# 4. Topic-Wise Video Resources
+
+## A. Numerical Ability
+
+Main AFCAT Mathematics lecture:
+
+https://www.youtube.com/watch?v=rRpZpEhiVDg
+
+| Topic | Priority | Video |
+|---|---|---|
+| Percentage | P1 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=210s |
+| Ratio and Proportion | P1 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=11730s |
+| Profit and Loss | P1 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=16259s |
+| Average | P1 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=23863s |
+| Time and Work | P1 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=29900s |
+| Time, Speed and Distance | P1 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=36193s |
+| Number System | P1 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=39406s |
+| Simple Interest | P2 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=33487s |
+| Compound Interest | P2 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=34436s |
+| Mixture and Alligation | P2 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=26462s |
+| Probability | P2 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=5073s |
+| Heights and Distances | P2 | https://www.youtube.com/watch?v=rRpZpEhiVDg&t=21862s |
+| Mensuration | P2 | https://www.youtube.com/watch?v=Wm8dZZ1FjVg&t=24270s |
+| Squares, Cubes, Roots and Exponents | P1 Revision | https://www.youtube.com/watch?v=Wm8dZZ1FjVg |
+| Statistics | P2 | https://www.youtube.com/watch?v=Wm8dZZ1FjVg |
+| Boats, Streams and Trains | P3 | https://www.youtube.com/watch?v=Wm8dZZ1FjVg |
+
+Use the relevant chapter segments only. Do not watch the entire marathon.
+
+## B. Reasoning and Military Aptitude
+
+Main lecture:
+
+https://www.youtube.com/watch?v=yZFawhbPPuo
+
+| Topic | Priority | Video |
+|---|---|---|
+| Direction Sense | P1 | https://www.youtube.com/watch?v=yZFawhbPPuo&t=139s |
+| Coding-Decoding | P1 | https://www.youtube.com/watch?v=yZFawhbPPuo&t=3914s |
+| Blood Relations | P1 | https://www.youtube.com/watch?v=yZFawhbPPuo&t=8700s |
+| Number Series | P1 | https://www.youtube.com/watch?v=yZFawhbPPuo&t=13309s |
+| Ranking | P2 | https://www.youtube.com/watch?v=yZFawhbPPuo&t=16845s |
+| Venn Diagrams | P2 | https://www.youtube.com/watch?v=yZFawhbPPuo&t=18092s |
+| Analogy | P1 Revision | https://www.youtube.com/watch?v=yZFawhbPPuo&t=20113s |
+| Figure Completion | P2 | https://www.youtube.com/watch?v=yZFawhbPPuo&t=20340s |
+| Non-Verbal Reasoning | P2 | https://www.youtube.com/watch?v=yZFawhbPPuo |
+
+Additional practice:
+
+- Coding-Decoding: https://www.airgurukul.com/class/l22-coding-decoding-part-01-afcat-reasoning-2025-airgurukul-prashant-sir
+- Analogy: https://www.airgurukul.com/class/l8-analogy-part-01-afcat-reasoning-2025-airgurukul-prashant-sir
+
+## C. English
+
+| Topic | Priority | Video |
+|---|---|---|
+| Subject-Verb Agreement | P1 | https://www.airgurukul.com/class/l2-subject-verb-agreement-part-2-afcat-english-2025-rules-and-examples-explained-sri |
+| Error Detection | P1 | https://www.airgurukul.com/class/l10-detect-error-in-sentence-part-2-afcat-2026-english-grammar-airgurukul-sri-niwas-sir |
+| Tenses | P1 | https://youtu.be/BoMGmpEGuLI |
+| Articles | P1 | https://youtu.be/YrrvjQGkgNw |
+| Prepositions | P1 | https://youtu.be/fpvBoe43RHw |
+| Synonyms and Antonyms | P2 | https://edurev.in/afcat-exam/videos/english-language-39732 |
+| Idioms and Phrases | P2 | https://edurev.in/afcat-exam/videos/english-language-39732 |
+| One-Word Substitution | P2 | https://edurev.in/afcat-exam/videos/english-language-39732 |
+| Cloze Test | P2 | https://edurev.in/afcat-exam/videos/english-language-39732 |
+| Reading Comprehension | P2 | https://edurev.in/afcat-exam/videos/english-language-39732 |
+| Sentence Rearrangement | P2 | https://edurev.in/afcat-exam/videos/english-language-39732 |
+| Homonyms | P3 | https://edurev.in/afcat-exam/videos/english-language-39732 |
+
+## D. General Awareness — Starting From Zero
+
+**Do not treat this section as revision. Start with the basics.**
+
+| Topic | Priority | Reliable Source |
+|---|---|---|
+| Constitution and Preamble | P1 | https://legislative.gov.in/constitution-of-india/ |
+| Fundamental Rights, Duties and DPSP | P1 | https://legislative.gov.in/constitution-of-india/ |
+| President, Prime Minister and Parliament | P1 | https://knowindia.india.gov.in/ |
+| Supreme Court and constitutional bodies | P2 | https://knowindia.india.gov.in/ |
+| Modern Indian History | P1 | https://ncert.nic.in/textbook.php |
+| 1857 Revolt and Freedom Movement | P1 | https://ncert.nic.in/textbook.php |
+| Indian Geography | P1 | https://ncert.nic.in/textbook.php |
+| Rivers, Mountains, Climate and Soils | P1 | https://ncert.nic.in/textbook.php |
+| Indian Air Force | P1 | https://indianairforce.nic.in/ |
+| Indian Army | P1 | https://indianarmy.nic.in/ |
+| Indian Navy | P1 | https://indiannavy.nic.in/ |
+| Missiles and Defence Systems | P1 | https://www.drdo.gov.in/ |
+| DRDO and Defence Organisations | P1 | https://www.drdo.gov.in/ |
+| Defence Exercises and Operations | P1 | https://pib.gov.in/ |
+| Basic Physics | P2 | https://ncert.nic.in/textbook.php |
+| Basic Chemistry | P2 | https://ncert.nic.in/textbook.php |
+| Basic Biology | P2 | https://ncert.nic.in/textbook.php |
+| Economy Basics | P2 | https://www.rbi.org.in/ |
+| Sports, Awards and Personalities | P2 | https://pib.gov.in/ |
+| Environment and Ecology | P2 | https://ncert.nic.in/textbook.php |
+| Current Affairs | P1 | https://pib.gov.in/ |
+
+### General Awareness — Topic-Specific YouTube Searches
+
+Choose one complete lesson from a reputable AFCAT educator for each topic. Verify factual details against the official sources above.
+
+- Indian Polity: https://www.youtube.com/results?search_query=AFCAT+Indian+Polity+constitution+parliament+lecture
+- Modern History: https://www.youtube.com/results?search_query=AFCAT+Modern+Indian+History+1857+freedom+movement+lecture
+- Indian Geography: https://www.youtube.com/results?search_query=AFCAT+Indian+Geography+rivers+mountains+climate+lecture
+- Defence Awareness: https://www.youtube.com/results?search_query=AFCAT+Defence+Awareness+IAF+Army+Navy+missiles+exercises
+- Basic Science: https://www.youtube.com/results?search_query=AFCAT+Basic+Science+physics+chemistry+biology+lecture
+
+---
+
+# 5. Daily Preparation Plan — 1 to 24 January
+
+Every day, complete the four subject blocks in the timetable.
+
+| Date | Numerical Ability — P1/P2/P3 | Reasoning — P1/P2/P3 | English — P1/P2/P3 | General Awareness — Starting From Zero |
+|---|---|---|---|---|
+| Jan 1 | Fractions, decimals, squares, cubes, exponents — P1 revision | Analogy and classification — P1 | Parts of speech and sentence basics — P1 | Constitution overview and Preamble — P1 |
+| Jan 2 | Percentage basics and fraction conversion — P1 | Number and alphabet series — P1 | Subject-verb agreement — P1 | Fundamental Rights, Duties and DPSP — P1 |
+| Jan 3 | Percentage increase/decrease and applications — P1 | Coding-decoding — P1 | Tenses — P1 | President, PM and Council of Ministers — P1 |
+| Jan 4 | Ratio and proportion — P1 | Blood relations — P1 | Articles — P1 | Parliament and law-making — P1 |
+| Jan 5 | Average — P1 | Direction sense — P1 | Prepositions — P1 | Supreme Court and constitutional bodies — P2 |
+| Jan 6 | Number system, divisibility, HCF and LCM — P1 | Ranking — P2 | Error detection — P1 | Revolt of 1857 — P1 |
+| Jan 7 | Mixed test: fractions, percentages, ratio and average — P1 | Week 1 mixed practice | Grammar test | Indian National Congress and early nationalism — P1 |
+| Jan 8 | Profit, loss and discount — P1 | Venn diagrams — P2 | Synonyms and antonyms — P2 | Swadeshi and Home Rule movements — P1 |
+| Jan 9 | Simple and compound interest — P2 | Mirror and water images — P2 | Idioms and phrases — P2 | Non-Cooperation, Civil Disobedience and Quit India — P1 |
+| Jan 10 | Time and work — P1 | Non-verbal figure series — P2 | One-word substitution — P2 | Indian states, capitals and neighbouring countries — P1 |
+| Jan 11 | Time, speed and distance — P1 | Figure classification — P2 | Sentence completion — P2 | Indian rivers, dams and mountains — P1 |
+| Jan 12 | Trains, boats and streams — P2 | Paper folding and embedded figures — P2 | Cloze test — P2 | Climate, monsoon, soils and crops — P2 |
+| Jan 13 | Mixture and alligation — P2 | Mixed verbal reasoning — P1 | Reading comprehension — P2 | IAF commands, ranks and aircraft categories — P1 |
+| Jan 14 | Numerical sectional test and correction | Reasoning sectional test | English sectional test | Indian Army and Navy basics — P1 |
+| Jan 15 | Area, perimeter and mensuration — P2 | Analogy and classification speed practice — P1 | Sentence rearrangement — P2 | Missiles, defence systems and DRDO — P1 |
+| Jan 16 | Probability — P2 | Series and missing numbers — P1 | Homonyms — P3 | Defence exercises and organisations — P1 |
+| Jan 17 | Statistics: mean, median and mode — P2 | Blood relations, directions and ranking — P1 | Grammar error correction — P1 | Basic Physics — P2 |
+| Jan 18 | Square roots, cube roots and exponents — P1 revision | Non-verbal mixed practice — P2 | Vocabulary and cloze revision — P2 | Basic Chemistry — P2 |
+| Jan 19 | Heights and distances — P2 | Venn diagrams and logical reasoning — P2 | Comprehension timed practice — P2 | Basic Biology — P2 |
+| Jan 20 | Clocks and weak arithmetic revision — P3/P1 | Military aptitude practice — P1 | One-word substitution, idioms and synonyms — P2 | Economy basics — P2 |
+| Jan 21 | Full numerical sectional test | Full reasoning sectional test | Full English sectional test | Sports, awards, organisations and environment — P2 |
+| Jan 22 | Correct weak numerical topics | Correct weak reasoning topics | Correct grammar mistakes | Current affairs and defence updates — P1 |
+| Jan 23 | Timed mixed arithmetic practice | Timed mixed reasoning | Timed English mixed test | Revise polity, history, geography and defence |
+| Jan 24 | Formula sheet and 25-question test | Pattern revision and 25 questions | Grammar revision and 25 questions | Complete GA notebook revision and self-test |
+
+---
+
+# 6. Mock Test Series — 25 to 30 January
+
+**One full-length mock every day. No new syllabus topics during this phase.**
+
+| Date | Mock | Main Objective |
+|---|---|---|
+| Jan 25 | Mock 1 | Establish baseline and identify weak sections |
+| Jan 26 | Mock 2 | Reduce avoidable negative marks |
+| Jan 27 | Mock 3 | Improve numerical accuracy and reasoning speed |
+| Jan 28 | Mock 4 | Improve English and GA recall |
+| Jan 29 | Mock 5 | Stabilise exam strategy and time management |
+| Jan 30 | Mock 6 | Final exam rehearsal and light revision |
+
+### Daily Mock Routine — 4 Hours
+
+| Activity | Time |
+|---|---:|
+| Full-length mock | 120 minutes |
+| Review incorrect and skipped questions | 45 minutes |
+| Re-solve questions without solutions | 25 minutes |
+| Revise weak concepts | 30 minutes |
+| Update mock tracker | 20 minutes |
+| **Total** | **240 minutes** |
+
+### Mock Score Tracker
+
+| Date | Correct | Wrong | Unattempted | Score (3 × Correct − Wrong) | Weak Section |
+|---|---:|---:|---:|---:|---|
+| Jan 25 | | | | | |
+| Jan 26 | | | | | |
+| Jan 27 | | | | | |
+| Jan 28 | | | | | |
+| Jan 29 | | | | | |
+| Jan 30 | | | | | |
+
+---
+
+# 7. Tricks and Tips
+
+## Numerical Ability
+
+- Memorise important fraction-to-percentage conversions:
+  - 1/2 = 50%
+  - 1/4 = 25%
+  - 1/5 = 20%
+  - 1/8 = 12.5%
+  - 3/4 = 75%
+- Identify the original value before calculating percentage change.
+- In ratio questions, calculate the total number of parts first.
+- Average = Total ÷ Number of items.
+- Total = Average × Number of items.
+- In time and work, convert work into daily work rates.
+- Maintain consistent units in speed and distance problems.
+- Write the formula before substituting numbers.
+- Understand the basic method before learning shortcuts.
+
+## Reasoning
+
+- Coding-decoding: use alphabet positions A=1 to Z=26.
+- Blood relations: draw a family tree.
+- Direction sense: draw N, S, E and W.
+- Number series: check differences, alternate terms, squares, cubes and multiplication.
+- Non-verbal reasoning: compare rotation, reflection, shading and number of objects.
+- Avoid solving long reasoning statements entirely in your head.
+
+## English
+
+- Check subject-verb agreement first in error detection.
+- Check tense consistency and pronoun reference.
+- Learn vocabulary in context with example sentences.
+- Read the question before scanning a comprehension passage.
+- In cloze tests, check grammar and meaning together.
+- Revise confusing words regularly.
+
+## General Awareness
+
+- Prepare short notes using: Fact → Explanation → Source.
+- Divide Defence Awareness into IAF, Army, Navy, DRDO, missiles and exercises.
+- Separate static GK from current affairs.
+- Verify recent appointments, exercises and defence developments using official sources.
+- Do not rely on unverified social-media lists.
+- Revise GA notes every third day.
+- Test recall without looking at the notebook.
+
+## Study Discipline
+
+- Watch only the assigned lecture.
+- Solve questions independently after watching.
+- Maintain one error notebook for all subjects.
+- Do not jump between unrelated topics.
+- Do not add new chapters after January 24.
+- Use January 25–30 exclusively for mocks and correction.
+- Sleep properly before the examination.
+
+---
+
+# 8. Exam Time Management
+
+Suggested starting strategy to test during mock examinations:
+
+| Section | Suggested Time |
+|---|---:|
+| English | 20 minutes |
+| General Awareness | 15 minutes |
+| Numerical Ability | 35 minutes |
+| Reasoning and Military Aptitude | 35 minutes |
+| Final Review | 15 minutes |
+| **Total** | **120 minutes** |
+
+- Attempt straightforward questions first.
+- Do not spend several minutes on one difficult calculation.
+- Return to marked questions in the second pass.
+- Avoid blind guessing because incorrect answers carry negative marks.
+- Adjust section order based on your mock-test performance.
+
+---
+
+# 9. Official Sources
+
+| Source | Purpose |
+|---|---|
+| https://careerairforce.gov.in/afcat-syllabus | Official AFCAT syllabus |
+| https://afcat.edcil.co.in/ | AFCAT official portal |
+| https://indianairforce.nic.in/ | IAF information |
+| https://indianarmy.nic.in/ | Indian Army information |
+| https://indiannavy.nic.in/ | Indian Navy information |
+| https://www.drdo.gov.in/ | Defence research and technology |
+| https://pib.gov.in/ | Government and defence updates |
+| https://ncert.nic.in/textbook.php | Basic academic concepts |
+| https://www.rbi.org.in/ | Economy and banking information |
+
+**PYQ integrity:** Official IAF model papers are model papers, not actual previous examination papers. Coaching-site papers labelled official are not automatically IAF-authenticated. Memory-based papers must remain separate and should only be used for additional practice.
+
+---
+
+# 10. Final Preparation Rules
+
+1. Follow the daily schedule in sequence.
+2. Complete P1 topics before spending extra time on P3 topics.
+3. Practise questions every day.
+4. Start General Awareness from the basics; do not skip it.
+5. Maintain an error notebook and revise it regularly.
+6. Finish syllabus consolidation by January 24.
+7. Attempt six full-length mocks from January 25 to January 30.
+8. Avoid learning major new concepts on January 30.
+9. Sleep properly before the examination.
+
+**Daily formula:**
+
+`LEARN → PRACTISE → CHECK → CORRECT → REVISE`
+
+**Target: Prepare with accuracy, consistency and a clear strategy.**
+
 
